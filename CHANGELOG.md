@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.50.4](https://github.com/viamin/aidp/compare/aidp/v0.50.3...aidp/v0.50.4) (2026-11-30)
+
+
+### Dependencies
+
+* **deps:** bump the minor-updates group with 3 updates ([#659](https://github.com/viamin/aidp/issues/659)) ([3bb7e44](https://github.com/viamin/aidp/commit/3bb7e4471b7a49c22f81a5a8f1cae9f71cb3e293))
+
 ## [0.50.3](https://github.com/viamin/aidp/compare/aidp/v0.50.2...aidp/v0.50.3) (2026-11-23)
 
 
