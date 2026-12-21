@@ -22,7 +22,7 @@ jobs:
       pr-number: ${{ steps.find-pr.outputs.pr-number }}
       pr-head-branch: ${{ steps.find-pr.outputs.pr-branch }}
     steps:
-      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc
         id: release
       - name: Find release PR
         id: find-pr
